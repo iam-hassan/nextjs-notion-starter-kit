@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@transitive-bullshit](https://github.com/transitive-bullshit) in [transitive-bullshit/nextjs-notion-starter-kit](https://github.com/transitive-bullshit/nextjs-notion-starter-kit).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 <p align="center">
   <a href="https://transitivebullsh.it/nextjs-notion-starter-kit">
     <img alt="Example article page" src="https://user-images.githubusercontent.com/552829/160132094-12875e09-41ec-450a-80fc-ae8cd488129d.jpg" width="689">
